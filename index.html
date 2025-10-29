@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>P8 — Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="avatar" aria-hidden="true">VK</div>
+      <div class="brand-meta">
+        <p class="subtitle">Report for</p>
+        <h1 class="title">Vadym Kulyk</h1>
+      </div>
+    </div>
+
+    <nav class="view-switch" aria-label="Перемикання періодів">
+      <button class="switch-btn" data-view="daily" aria-pressed="true">Щоденно</button>
+      <button class="switch-btn" data-view="weekly" aria-pressed="false">Тижнево</button>
+    </nav>
+  </header>
+
+  <main id="dashboard" class="dashboard" aria-live="polite">
+    
+  </main>
+
+  <template id="card-tpl">
+    <article class="card" tabindex="0">
+      <div class="card-header" data-bg="">
+        <img class="icon" alt="" />
+      </div>
+      <div class="card-body">
+        <div class="row">
+          <h2 class="card-title"></h2>
+          <button class="menu-btn" aria-label="Відкрити меню">⋯</button>
+        </div>
+        <div class="times">
+          <div class="current"></div>
+          <div class="previous"></div>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>
